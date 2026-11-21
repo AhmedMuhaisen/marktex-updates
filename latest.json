@@ -1,17 +1,17 @@
 {
   "protocol": 1,
-  "build": 25,
+  "build": 26,
   "version": "1.0.0",
-  "notes": "تصليح خطأ بحفظ المنتج من صفحة التعديل (مثلًا لما تضيف صورة)، والأرقام اللي آخرها صفر صارت تبيّن صح بالتعديل (30 كانت تطلع 3)",
-  "created": "2026-11-14T12:38:18.456Z",
+  "notes": "شاشة «إدارة العمليات» صارت تعرف عمليات اللابتوب: كل فاتورة وشراء وسند وتعديل منتج أو زبون بينرفع باسم الكاشير اللي عمله، وتحذير بفاتورة الشراء لما سعر الحبة أعلى بكثير من سعر البيع",
+  "created": "2026-11-21T11:59:25.560Z",
   "requiresFull": false,
   "runtime": {
     "electron": "31.7.7"
   },
   "manifest": {
-    "path": "manifests/25.json.gz",
-    "sha256": "29c48b3eee080797cb12124b5afb04501ada9d5d14bd2fe1dfb0f1e2bea1ed3f",
-    "size": 585031
+    "path": "manifests/26.json.gz",
+    "sha256": "cb00564c924a81173323015ef20f1991f173be34f71249ed815047ceb51e1bb4",
+    "size": 585201
   },
   "baseUrl": "https://raw.githubusercontent.com/AhmedMuhaisen/marktex-updates/main/"
 }
