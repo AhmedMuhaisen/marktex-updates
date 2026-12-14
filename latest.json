@@ -1,16 +1,16 @@
 {
   "protocol": 1,
-  "build": 28,
+  "build": 29,
   "version": "1.0.0",
-  "notes": "فاتورة الشراء الجديدة: رابط «عدد الحبات غلط؟» تحت الوحدة بيخليك تصحّح عدد الحبات بالباكو أو الكرتونة وانت بتسجّل الشراء",
-  "created": "2026-12-11T15:17:26.757Z",
+  "notes": "الانتقال بين الفروع: صرت تضل مسجّل دخول بكل فرع، ما بدّك تسجّل من أول وجديد كل ما تبدّل",
+  "created": "2026-12-14T17:35:51.739Z",
   "requiresFull": false,
   "runtime": {
     "electron": "31.7.7"
   },
   "manifest": {
-    "path": "manifests/28.json.gz",
-    "sha256": "70a98a4755d2e3eeab1ad0fe84c69164bd01d3fce20d1d51a74c1a53d9f113ca",
+    "path": "manifests/29.json.gz",
+    "sha256": "7d04dc5463981a8c0e2e61d4374b4bfc6ab40fad9e74d365fbf1fa27db295be8",
     "size": 585393
   },
   "baseUrl": "https://raw.githubusercontent.com/AhmedMuhaisen/marktex-updates/main/"
